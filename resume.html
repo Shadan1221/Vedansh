@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume | Vedansh Gupta</title>
+    <meta name="description" content="Professional resume of Vedansh Gupta, IPM student at IIM Jammu. Coordinator for Alumni Relations, experienced in HR operations and case competitions.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <style>
+        :root {
+            --bg-dark: #0A0E1A;
+            --bg-card: #121829;
+            --primary: #2563EB;
+            --accent: #60A5FA;
+            --text-primary: #F8FAFC;
+            --text-secondary: #94A3B8;
+            --text-muted: #64748B;
+            --border-color: rgba(255, 255, 255, 0.08);
+            
+            --print-bg: #FFFFFF;
+            --print-text: #1E293B;
+            --print-text-secondary: #475569;
+            --print-primary: #1D4ED8;
+            --print-border: #E2E8F0;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            color: var(--text-primary);
+            font-family: 'Inter', sans-serif;
+            line-height: 1.5;
+            padding: 40px 20px;
+        }
+
+        .resume-actions-bar {
+            max-width: 800px;
+            margin: 0 auto 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .back-link {
+            color: var(--accent);
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-family: 'Outfit', sans-serif;
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: color 0.2s ease;
+        }
+
+        .back-link:hover {
+            color: var(--text-primary);
+        }
+
+        .btn-print {
+            background-color: var(--primary);
+            color: var(--text-primary);
+            border: none;
+            border-radius: 8px;
+            padding: 0.6rem 1.4rem;
+            font-family: 'Outfit', sans-serif;
+            font-weight: 600;
+            font-size: 0.95rem;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: background-color 0.2s ease;
+        }
+
+        .btn-print:hover {
+            background-color: #1D4ED8;
+        }
+
+        .resume-wrapper {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 50px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+        }
+
+        /* Resume Header */
+        .resume-header {
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 30px;
+            margin-bottom: 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+        }
+
+        .header-title h1 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 2.5rem;
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            margin-bottom: 0.3rem;
+        }
+
+        .header-title p {
+            color: var(--accent);
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.1rem;
+            font-weight: 500;
+        }
+
+        .header-contact {
+            list-style: none;
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+            display: flex;
+            flex-direction: column;
+            gap: 0.4rem;
+        }
+
+        .header-contact li {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .header-contact svg {
+            width: 14px;
+            height: 14px;
+            color: var(--accent);
+        }
+
+        /* Resume Sections */
+        .resume-section {
+            margin-bottom: 30px;
+        }
+
+        .resume-section-title {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.25rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--accent);
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 8px;
+            margin-bottom: 20px;
+        }
+
+        /* Resume Items */
+        .resume-item {
+            margin-bottom: 20px;
+        }
+
+        .resume-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            font-weight: 600;
+            font-size: 1.05rem;
+            margin-bottom: 0.2rem;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .item-title {
+            color: var(--text-primary);
+        }
+
+        .item-date {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        .item-subheader {
+            display: flex;
+            justify-content: space-between;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+            margin-bottom: 0.6rem;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .item-org {
+            font-weight: 500;
+            color: var(--accent);
+        }
+
+        .item-location {
+            color: var(--text-muted);
+        }
+
+        .item-bullets {
+            list-style: none;
+            padding-left: 1rem;
+        }
+
+        .item-bullets li {
+            position: relative;
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+            margin-bottom: 0.4rem;
+        }
+
+        .item-bullets li::before {
+            content: '•';
+            position: absolute;
+            left: -1rem;
+            color: var(--accent);
+        }
+
+        /* Skills Layout */
+        .resume-skills-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.5rem;
+        }
+
+        .skill-group-row {
+            font-size: 0.9rem;
+            margin-bottom: 0.6rem;
+        }
+
+        .skill-group-name {
+            font-weight: 600;
+            color: var(--text-primary);
+            display: inline-block;
+            width: 150px;
+        }
+
+        .skill-group-values {
+            color: var(--text-secondary);
+        }
+
+        /* Education & Achievements list */
+        .edu-ach-item {
+            margin-bottom: 12px;
+            font-size: 0.95rem;
+        }
+
+        .edu-ach-item strong {
+            color: var(--text-primary);
+        }
+
+        .edu-ach-item span {
+            color: var(--text-secondary);
+        }
+
+        .edu-ach-detail {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            margin-top: 0.1rem;
+        }
+
+        /* ==========================================================================
+           PRINT MEDIA QUERIES (CONVERTS TO WHITE BACK / DARK TEXT)
+           ========================================================================== */
+        @media print {
+            body {
+                background-color: var(--print-bg) !important;
+                color: var(--print-text) !important;
+                padding: 0 !important;
+            }
+
+            .resume-actions-bar {
+                display: none !important;
+            }
+
+            .resume-wrapper {
+                border: none !important;
+                padding: 0 !important;
+                background-color: var(--print-bg) !important;
+                box-shadow: none !important;
+                max-width: 100% !important;
+            }
+
+            .resume-header {
+                border-bottom-color: var(--print-border) !important;
+            }
+
+            .header-title h1 {
+                color: var(--print-text) !important;
+            }
+
+            .header-title p {
+                color: var(--print-primary) !important;
+            }
+
+            .header-contact {
+                color: var(--print-text-secondary) !important;
+            }
+
+            .header-contact svg {
+                color: var(--print-primary) !important;
+            }
+
+            .resume-section-title {
+                color: var(--print-primary) !important;
+                border-bottom-color: var(--print-border) !important;
+            }
+
+            .item-title {
+                color: var(--print-text) !important;
+            }
+
+            .item-date,
+            .item-location,
+            .item-bullets li,
+            .skill-group-values,
+            .edu-ach-item span {
+                color: var(--print-text-secondary) !important;
+            }
+
+            .item-org {
+                color: var(--print-primary) !important;
+            }
+
+            .item-bullets li::before {
+                color: var(--print-primary) !important;
+            }
+
+            .skill-group-name,
+            .edu-ach-item strong {
+                color: var(--print-text) !important;
+            }
+
+            .edu-ach-detail {
+                color: var(--print-text-secondary) !important;
+                opacity: 0.8;
+            }
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            body {
+                padding: 20px 10px;
+            }
+            .resume-wrapper {
+                padding: 20px;
+            }
+            .resume-header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            .resume-skills-grid {
+                grid-template-columns: 1fr;
+            }
+            .skill-group-row {
+                display: flex;
+                flex-direction: column;
+                gap: 0.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Actions Bar (Hidden on print) -->
+    <div class="resume-actions-bar">
+        <a href="index.html" class="back-link">
+            <i data-lucide="arrow-left"></i>
+            <span>Back to Portfolio</span>
+        </a>
+        <button onclick="window.print()" class="btn-print">
+            <i data-lucide="printer"></i>
+            <span>Print Resume / PDF</span>
+        </button>
+    </div>
+
+    <!-- Main Resume Container -->
+    <div class="resume-wrapper">
+        <!-- Header -->
+        <header class="resume-header">
+            <div class="header-title">
+                <h1>Vedansh Gupta</h1>
+                <p>IPM Student @ IIM Jammu</p>
+            </div>
+            <ul class="header-contact">
+                <li><i data-lucide="phone"></i> +91 9899611355</li>
+                <li><i data-lucide="mail"></i> ipm25140@iimj.ac.in</li>
+                <li><i data-lucide="map-pin"></i> New Delhi, India</li>
+            </ul>
+        </header>
+
+        <!-- Education Section -->
+        <section class="resume-section">
+            <h2 class="resume-section-title">Education</h2>
+            
+            <div class="resume-item">
+                <div class="item-header">
+                    <span class="item-title">Integrated Program in Management (IPM)</span>
+                    <span class="item-date">2025 – 2030</span>
+                </div>
+                <div class="item-subheader">
+                    <span class="item-org">Indian Institute of Management (IIM) Jammu</span>
+                    <span class="item-location">Jammu, India</span>
+                </div>
+                <div class="edu-ach-detail"><em>Result yet to be released</em></div>
+            </div>
+
+            <div class="resume-item" style="margin-top: 15px;">
+                <div class="item-header">
+                    <span class="item-title">Class XII (CBSE)</span>
+                    <span class="item-date">2025</span>
+                </div>
+                <div class="item-subheader">
+                    <span class="item-org">Birla Vidya Niketan</span>
+                    <span class="item-location">New Delhi, India</span>
+                </div>
+                <div class="edu-ach-detail">Score: 89.1%</div>
+            </div>
+
+            <div class="resume-item" style="margin-top: 15px;">
+                <div class="item-header">
+                    <span class="item-title">Class X (CBSE)</span>
+                    <span class="item-date">2023</span>
+                </div>
+                <div class="item-subheader">
+                    <span class="item-org">Birla Vidya Niketan</span>
+                    <span class="item-location">New Delhi, India</span>
+                </div>
+                <div class="edu-ach-detail">Score: 85.2%</div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section class="resume-section">
+            <h2 class="resume-section-title">Work Experience</h2>
+            
+            <!-- Job 1 -->
+            <div class="resume-item">
+                <div class="item-header">
+                    <span class="item-title">Alumni Relations Committee Coordinator</span>
+                    <span class="item-date">Sept 2025 – Present</span>
+                </div>
+                <div class="item-subheader">
+                    <span class="item-org">IIM Jammu</span>
+                    <span class="item-location">On-Site</span>
+                </div>
+                <ul class="item-bullets">
+                    <li>Spearheading alumni engagement through meets, strengthening institute–alumni relationships.</li>
+                    <li>Coordinating with a 40+ member team to execute structured alumni outreach initiatives.</li>
+                    <li>Managing and organizing 5+ sessions under alumni speaker series "Margdarshan".</li>
+                </ul>
+            </div>
+
+            <!-- Job 2 -->
+            <div class="resume-item">
+                <div class="item-header">
+                    <span class="item-title">HR Intern</span>
+                    <span class="item-date">Dec 2025 – Feb 2026</span>
+                </div>
+                <div class="item-subheader">
+                    <span class="item-org">The Rojgaar</span>
+                    <span class="item-location">Remote</span>
+                </div>
+                <ul class="item-bullets">
+                    <li>Coordinated end-to-end recruitment processes including HR rounds, scheduling &amp; evaluations.</li>
+                    <li>Streamlined candidate communication and interview workflows to improve hiring efficiency.</li>
+                    <li>Assisted in shortlisting candidates and managing feedback for timely hiring decisions.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Positions of Responsibility -->
+        <section class="resume-section">
+            <h2 class="resume-section-title">Positions of Responsibility</h2>
+            
+            <div class="resume-item">
+                <div class="item-header">
+                    <span class="item-title">Member, Artist Management Team</span>
+                    <span class="item-date">Oct 2025 – Mar 2026</span>
+                </div>
+                <div class="item-subheader">
+                    <span class="item-org">Empyrean IIM Jammu</span>
+                    <span class="item-location">On-Site</span>
+                </div>
+                <ul class="item-bullets">
+                    <li>Negotiated artist collaborations and finalized remuneration for performances/events.</li>
+                    <li>Managed artist relations and coordinated performances for the annual fest.</li>
+                </ul>
+            </div>
+
+            <div class="resume-item">
+                <div class="item-header">
+                    <span class="item-title">Member, POD Club (Podcast Club)</span>
+                    <span class="item-date">Aug 2025 – Present</span>
+                </div>
+                <div class="item-subheader">
+                    <span class="item-org">IIM Jammu</span>
+                    <span class="item-location">On-Site</span>
+                </div>
+                <ul class="item-bullets">
+                    <li>Facilitated communication and executed podcast initiatives to enhance audience outreach.</li>
+                    <li>Developed podcast content ideas to drive consistent audience engagement.</li>
+                </ul>
+            </div>
+
+            <div class="resume-item">
+                <div class="item-header">
+                    <span class="item-title">Member, Merchandise Team</span>
+                    <span class="item-date">Nov 2025 – Present</span>
+                </div>
+                <div class="item-subheader">
+                    <span class="item-org">IIM Jammu</span>
+                    <span class="item-location">On-Site</span>
+                </div>
+                <ul class="item-bullets">
+                    <li>Designed batch merchandise aligned with student preferences and institute branding.</li>
+                    <li>Coordinated with vendors to ensure timely production and delivery schedules.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Achievements & Certifications -->
+        <section class="resume-section">
+            <h2 class="resume-section-title">Achievements &amp; Certifications</h2>
+            
+            <div class="edu-ach-item">
+                <strong>Runner-Up</strong>, National Level Case Competition <span>— Econ'26 "The Product Arena" by IIT Delhi</span>
+            </div>
+            
+            <div class="edu-ach-item">
+                <strong>National Finalist</strong>, National Level Case Competition <span>— Econ'26 "PTP Enactus" by IIT Delhi</span>
+            </div>
+
+            <div class="edu-ach-item">
+                <strong>JIPMAT Score: 360</strong> <span>— 99.89 percentile in JIPMAT Entrance Exam</span>
+            </div>
+
+            <div class="edu-ach-item">
+                <strong>Certification: Microsoft Training &amp; AI Tools Training</strong> <span>— Madhav ki Pathshala, July–Sept 2025 (Hybrid)</span>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="resume-section">
+            <h2 class="resume-section-title">Skills</h2>
+            
+            <div class="resume-skills-grid">
+                <div>
+                    <div class="skill-group-row">
+                        <span class="skill-group-name">Business Tools:</span>
+                        <span class="skill-group-values">Market Research, Data Visualization, Content Creation</span>
+                    </div>
+                    <div class="skill-group-row">
+                        <span class="skill-group-name">Software:</span>
+                        <span class="skill-group-values">MS Excel, PowerPoint, Word, Google Slides/Docs</span>
+                    </div>
+                    <div class="skill-group-row">
+                        <span class="skill-group-name">Design/Media:</span>
+                        <span class="skill-group-values">Canva, CapCut, InShot, Photoshop</span>
+                    </div>
+                </div>
+                <div>
+                    <div class="skill-group-row">
+                        <span class="skill-group-name">AI Tools:</span>
+                        <span class="skill-group-values">ChatGPT, Claude, Grok, DeepSeek, Perplexity</span>
+                    </div>
+                    <div class="skill-group-row">
+                        <span class="skill-group-name">Soft Skills:</span>
+                        <span class="skill-group-values">Communication, Collaboration, Leadership, Teamwork</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Extracurriculars & Languages -->
+        <section class="resume-section" style="margin-bottom: 0;">
+            <h2 class="resume-section-title">Additional Info</h2>
+            
+            <div class="edu-ach-item">
+                <strong>Extracurriculars:</strong> <span>Competed in intra-college basketball tournament demonstrating teamwork &amp; strategic gameplay.</span>
+            </div>
+            
+            <div class="edu-ach-item">
+                <strong>Languages:</strong> <span>English (Full Proficiency), Hindi (Full Proficiency)</span>
+            </div>
+        </section>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            if (typeof lucide !== 'undefined') {
+                lucide.createIcons();
+            }
+        });
+    </script>
+</body>
+</html>
