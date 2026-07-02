@@ -1774,3 +1774,68 @@ body {
         flex-wrap: wrap;
     }
 }
+
+/* Basketball Infographic */
+.basketball-infographic {
+    margin-top: 1.5rem;
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 1.2rem;
+}
+
+.court-wrapper {
+    position: relative;
+    width: 100%;
+    margin-bottom: 1.2rem;
+    display: flex;
+    justify-content: center;
+}
+
+.basketball-court {
+    width: 100%;
+    max-height: 180px;
+    background-color: rgba(10, 14, 26, 0.4);
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.infographic-stats {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.info-stat-row {
+    font-size: 0.85rem;
+}
+
+.info-stat-labels {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.3rem;
+    font-weight: 500;
+}
+
+.info-stat-name {
+    color: var(--text-secondary);
+}
+
+.info-stat-value {
+    color: var(--accent);
+    font-weight: 600;
+}
+
+.info-progress-bg {
+    width: 100%;
+    height: 6px;
+    background-color: rgba(255, 255, 255, 0.04);
+    border-radius: 3px;
+    overflow: hidden;
+}
+
+.info-progress-fill {
+    height: 100%;
+    background-color: var(--accent);
+    border-radius: 3px;
+}
